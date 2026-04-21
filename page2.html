@@ -1,0 +1,682 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>Pro Links |jalal chahbi</title>
+
+<link href="https://www.instagram.com/jalal_iiiiy?igsh=YXVrdDNtM250eGww&utm_source=qr" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a1f2c, #102b38, #1a3f4f);
+  background-size: 200% 200%;
+  animation: bgShift 14s ease infinite alternate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 20px;
+  position: relative;
+  transition: background 0.4s ease, background-color 0.3s ease;
+}
+
+/* متغيرات الوضع الفاتح */
+body.light {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  background-size: 200% 200%;
+  animation: bgShiftLight 14s ease infinite alternate;
+  color:orange# 1f2a3e;
+}
+
+body.light .container {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+}
+
+body.light .link {
+  background: rgba(255, 255, 255, 0.6);
+  color: #0f2b3d;
+  border: 1px solid rgba(255,255,255,0.9);
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+body.light .link:hover {
+  background: rgba(255, 255, 255, 0.85);
+  transform: scale(1.03);
+  color: #000;
+}
+
+body.light .toggle {
+  background: #1f2a3e;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body.light .copy {
+  background: rgba(0,0,0,0.1);
+  color: #1f2a3e;
+  font-weight: 600;
+}
+
+body.light .copy:active {
+  background: rgba(0,0,0,0.2);
+}
+
+body.light h1 {
+  color: #0b2b36;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.5);
+}
+
+@keyframes bgShift {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+
+@keyframes bgShiftLight {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* الخلفية الثابتة للشعارات المتحركة */
+.social-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.social-bg img {
+  position: absolute;
+  width: 55px;
+  opacity: 0.13;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2));
+  animation: floatLogos 24s infinite alternate ease-in-out;
+  transition: transform 0.2s;
+}
+
+body.light .social-bg img {
+  opacity: 0.2;
+  filter: brightness(0.7);
+}
+
+/* حركات فردية مميزة */
+.social-bg img:nth-child(1) {
+  top: 12%;
+  left: 8%;
+  width: 65px;
+  animation-duration: 19s;
+  animation-delay: -2s;
+}
+.social-bg img:nth-child(2) {
+  top: 65%;
+  left: 85%;
+  width: 70px;
+  animation-duration: 22s;
+  animation-delay: 0s;
+}
+.social-bg img:nth-child(3) {
+  top: 40%;
+  left: 15%;
+  width: 50px;
+  animation-duration: 26s;
+  animation-delay: -5s;
+}
+.social-bg img:nth-child(4) {
+  top: 80%;
+  left: 35%;
+  width: 60px;
+  animation-duration: 20s;
+  animation-delay: -3s;
+}
+.social-bg img:nth-child(5) {
+  top: 20%;
+  left: 75%;
+  width: 55px;
+  animation-duration: 28s;
+  animation-delay: -1s;
+}
+.social-bg img:nth-child(6) {
+  top: 55%;
+  left: 50%;
+  width: 45px;
+  animation-duration: 30s;
+  animation-delay: -7s;
+}
+
+@keyframes floatLogos {
+  0% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-35px) rotate(12deg) scale(1.05);
+  }
+  100% {
+    transform: translateY(25px) rotate(-8deg) scale(0.95);
+  }
+}
+
+/* حاوية الزجاج الرئيسية */
+.container {
+  position: relative;
+  z-index: 12;
+  text-align: center;
+  width: 100%;
+  max-width: 430px;
+  background: rgba(10, 30, 40, 0.38);
+  backdrop-filter: blur(16px);
+  padding: 28px 20px 30px;
+  border-radius: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255,255,255,0.1);
+  transition: all 0.25s ease;
+  animation: floatContainer 3s infinite alternate;
+}
+
+@keyframes floatContainer {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-6px); }
+}
+
+/* الصورة الشخصية */
+.profile img {
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  object-fit: cover;
+  background: #ffffff20;
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.profile img:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  margin: 16px 0 20px;
+  font-weight: 800;
+  font-size: 1.9rem;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  word-break: break-word;
+}
+
+/* الروابط الأنيقة */
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 14px 0;
+  padding: 14px 12px;
+  border-radius: 100px;
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  position: relative;
+  overflow: hidden;
+  letter-spacing: 0.3px;
+}
+
+.link i {
+  font-style: normal;
+  font-size: 1.35rem;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.2));
+}
+
+.link:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: rgba(255, 255, 255, 0.28);
+  border-color: rgba(255,255,240,0.7);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.link:active {
+  transform: scale(0.98);
+}
+
+/* تأثير التموج عند الضغط */
+.link:active::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 80%);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: rippleEffect 0.5s ease-out;
+  pointer-events: none;
+}
+
+@keyframes rippleEffect {
+  0% {
+    opacity: 0.7;
+    transform: translate(-50%, -50%) scale(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.5);
+  }
+}
+
+/* أزرار التحكم */
+.toggle {
+  margin-top: 20px;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #0a2f3f;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: 0.2s;
+  backdrop-filter: blur(4px);
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.toggle:hover {
+  transform: scale(0.97);
+  background: white;
+}
+
+.copy {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  opacity: 0.9;
+  cursor: pointer;
+  display: inline-block;
+  padding: 7px 18px;
+  border-radius: 60px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+.copy:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(0.97);
+}
+
+.copy:active {
+  transform: scale(0.95);
+}
+
+/* جسيمات الخلفية الديناميكية */
+#bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  display: block;
+  pointer-events: none;
+}
+
+/* تحسين للأجهزة الصغيرة */
+@media (max-width: 480px) {
+  .container {
+    padding: 22px 16px 26px;
+  }
+  .link {
+    padding: 12px 10px;
+    font-size: 1rem;
+  }
+  .profile img {
+    width: 100px;
+    height: 100px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+  .social-bg img {
+    width: 40px;
+    opacity: 0.1;
+  }
+}
+
+/* رسالة توست مخصصة للنسخ */
+.toast-msg {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) scale(0.9);
+  background: #1e2f3c;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 50px;
+  font-weight: bold;
+  backdrop-filter: blur(12px);
+  z-index: 200;
+  opacity: 0;
+  transition: 0.2s ease;
+  pointer-events: none;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+body.light .toast-msg {
+  background: #ffffffcc;
+  color: #0a2f3f;
+  backdrop-filter: blur(8px);
+}
+</style>
+</head>
+<body>
+
+<!-- قماش الجسيمات المتقدمة -->
+<canvas id="bg"></canvas>
+
+<!-- خلفية أيقونات وسائل التواصل المتطايرة -->
+<div class="social-bg">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="whatsapp icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="instagram icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="linkedin icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="facebook icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="tiktok icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" alt="x icon">
+</div>
+
+<div class="container">
+  <div class="profile">
+    <!-- صورة احترافية جديدة بدقة عالية (رمز عصري) -->
+    <img src="0094e944-dff7-42c7-bfc6-88553e4b2fc5.jpeg" alt="profile">
+  </div>
+
+  <h1 id="displayName">jalal chahbi</h1>
+
+  <!-- روابط التواصل الأساسية (تم إزالة تويتر وجيت هب) -->
+  <a href="https://wa.me/966512345678" target="_blank" class="link" data-link="whatsapp">
+    <i></i> <span>whatsApp</span>
+  </a>
+  <a href="https://instagram.com/_example" target="_blank" class="link" data-link="instagram">
+    <i></i> <span>Instagram</span>
+  </a>
+  <a href="https://linkedin.com/in/example" target="_blank" class="link" data-link="linkedin">
+    <i></i> <span>Linkedin</span>
+  </a>
+  <a href="https://facebook.com/example" target="_blank" class="link" data-link="facebook">
+    <i></i> <span>facebook</span>
+  </a>
+
+  <div class="toggle" onclick="toggleMode()"> dark mode / the Conqueror</div>
+  <div class="copy" onclick="copyPageLink()">Copy the page 
+  link</div>
+</div>
+
+<audio id="clickAudio" preload="auto">
+  <source src="https://www.soundjay.com/buttons/sounds/button-16.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  // ---- إدارة الصوت مع تحسين التوافق ----
+  function playClickSound() {
+    const audio = document.getElementById('clickAudio');
+    if (audio) {
+      audio.currentTime = 0;
+      audio.play().catch(e => console.log("Audio play blocked:", e));
+    }
+  }
+
+  // ربط الصوت بكل الروابط وأزرار التفاعل
+  const allInteractive = document.querySelectorAll('.link, .toggle, .copy');
+  allInteractive.forEach(el => {
+    el.addEventListener('click', (e) => {
+      playClickSound();
+    });
+  });
+
+  // ---- الوضع المظلم/الفاتح المحسن مع حفظ التفضيل ----
+  function toggleMode() {
+    document.body.classList.toggle('light');
+    const isLight = document.body.classList.contains('light');
+    localStorage.setItem('proLinksTheme', isLight ? 'light' : 'dark');
+    
+    // تغيير رمز النص في الزر حسب الحالة
+    const toggleBtn = document.querySelector('.toggle');
+    if (toggleBtn) {
+      if (isLight) {
+        toggleBtn.innerHTML = ' Dark mode / the Conqueror';
+      } else {
+        toggleBtn.innerHTML = ' Dark mode /the Conqueror' ;
+      }
+    }
+  }
+  
+  // استرجاع الثيم المحفوظ
+  const savedTheme = localStorage.getItem('proLinksTheme');
+  if (savedTheme === 'light') {
+    document.body.classList.add('light');
+    const toggleBtn = document.querySelector('.toggle');
+    if (toggleBtn) toggleBtn.innerHTML = '🌙 / ☀️ ';
+  }
+
+  // ---- نسخ الرابط مع رسالة منبثقة جميلة (toast) ----
+  function showToastMessage(message) {
+    let toast = document.querySelector('.toast-msg');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'toast-msg';
+      document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.style.opacity = '1';
+    toast.style.transform = 'translateX(-50%) scale(1)';
+    setTimeout(() => {
+      toast.style.opacity = '0';
+      toast.style.transform = 'translateX(-50%) scale(0.9)';
+    }, 2000);
+  }
+
+  function copyPageLink() {
+    const currentUrl = window.location.href;
+    navigator.clipboard.writeText(currentUrl).then(() => {
+      showToastMessage('✅ تم نسخ الرابط بنجاح! 🔗');
+    }).catch(() => {
+      alert("⚠️ لا يمكن نسخ الرابط يدوياً");
+    });
+  }
+
+  // ---- تحسين الجسيمات المتقدمة مع تغيير ألوان خفيفة حسب الثيم ----
+  const canvas = document.getElementById('bg');
+  const ctx = canvas.getContext('2d');
+  
+  let width = window.innerWidth;
+  let height = window.innerHeight;
+  let particlesArray = [];
+  let particleCount = 140;
+  
+  function resizeCanvas() {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = width;
+    canvas.height = height;
+    initParticles();
+  }
+  
+  function initParticles() {
+    particlesArray = [];
+    for (let i = 0; i < particleCount; i++) {
+      particlesArray.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        radius: Math.random() * 2.5 + 0.8,
+        dx: (Math.random() - 0.5) * 0.5,
+        dy: (Math.random() - 0.5) * 0.4,
+        alpha: Math.random() * 0.5 + 0.2
+      });
+    }
+  }
+  
+  function drawParticles() {
+    if (!ctx) return;
+    ctx.clearRect(0, 0, width, height);
+    
+    // لون الجسيمات يتغير بتأثير خفيف حسب الوضع الحالي (أبيض في الداكن، رمادي غامق في الفاتح)
+    const isLightTheme = document.body.classList.contains('light');
+    const particleColor = isLightTheme ? 'rgba(30, 40, 55, 0.7)' : 'rgba(255, 250, 240, 0.8)';
+    
+    for (let p of particlesArray) {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+      ctx.fillStyle = particleColor;
+      ctx.fill();
+      
+      // تحديث الموقع
+      p.x += p.dx;
+      p.y += p.dy;
+      
+      // إعادة تعيين عند الحدود
+      if (p.x < 0) p.x = width;
+      if (p.x > width) p.x = 0;
+      if (p.y < 0) p.y = height;
+      if (p.y > height) p.y = 0;
+    }
+    requestAnimationFrame(drawParticles);
+  }
+  
+  window.addEventListener('resize', () => {
+    resizeCanvas();
+  });
+  
+  resizeCanvas();
+  drawParticles();
+  
+  // مراقبة تغيير الثيم لتحديث لون الجسيمات بشكل فوري (إعادة رسم تلقائي)
+  const observer = new MutationObserver(() => {
+    // سيتم تحديث الألوان في كل إطار تلقائياً في drawParticles
+  });
+  observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  
+  // ---- تحسين الروابط: إضافة روابط حقيقية قابلة للتعديل بسهولة ----
+  const nameHeader = document.getElementById('displayName');
+  if (nameHeader) {
+    nameHeader.addEventListener('dblclick', () => {
+      const newName = prompt('✏️ أدخل اسم المستخدم الجديد:', nameHeader.innerText.replace('@', ''));
+      if (newName && newName.trim() !== '') {
+        let formatted = newName.startsWith('@') ? newName : `@${newName}`;
+        nameHeader.innerText = formatted;
+        localStorage.setItem('proUsername', formatted);
+      }
+    });
+  }
+  
+  // تحميل اسم المستخدم المخزن
+  const storedName = localStorage.getItem('proUsername');
+  if (storedName && nameHeader) {
+    nameHeader.innerText = storedName;
+  }
+  
+  // تحديث روابط التواصل بشكل ديناميكي من localStorage (تخصيص متقدم)
+  const defaultLinks = {
+    whatsapp: "https://wa.me/+212690501203",
+    instagram: "https://www.instagram.com/jalal_iiiiy?igsh=YXVrdDNtM250eGww&utm_source=qr",
+    linkedin: "https://www.linkedin.com/in/jilali-chahbi-0010003bb?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    facebook: "https://www.facebook.com/share/17TaPsmkFU/?mibextid=wwXIfr"
+  };
+  
+  // تحميل الروابط المخزنة إذا وجدت
+  const storedLinks = localStorage.getItem('proCustomLinks');
+  let customLinks = {};
+  if (storedLinks) {
+    try {
+      customLinks = JSON.parse(storedLinks);
+    } catch(e) {}
+  }
+  
+  function applyStoredLinks() {
+    document.querySelectorAll('.link').forEach(linkEl => {
+      const type = linkEl.getAttribute('data-link');
+      if (type) {
+        let finalUrl = (customLinks[type] && customLinks[type] !== "") ? customLinks[type] : defaultLinks[type];
+        if (finalUrl) {
+          linkEl.setAttribute('href', finalUrl);
+        }
+        // إضافة إمكانية النقر المزدوج لتعديل الرابط
+        linkEl.addEventListener('dblclick', (e) => {
+          e.preventDefault();
+          const currentHref = linkEl.getAttribute('href');
+          const newLink = prompt(`🔗 تعديل رابط ${linkEl.querySelector('span')?.innerText || type}:`, currentHref);
+          if (newLink && (newLink.startsWith('http://') || newLink.startsWith('https://'))) {
+            linkEl.setAttribute('href', newLink);
+            customLinks[type] = newLink;
+            localStorage.setItem('proCustomLinks', JSON.stringify(customLinks));
+            showToastMessage(`✅ تم تحديث رابط ${type}`);
+          } else if (newLink && newLink !== "") {
+            showToastMessage("⚠️ الرابط يجب أن يبدأ بـ http:// أو https://");
+          }
+        });
+      }
+    });
+  }
+  
+  applyStoredLinks();
+  
+  // إضافة إمكانية تخصيص اسم الزر ونص الرابط (اختياري) نضيف خيار تعديل نص الرابط بالنقر المزدوج على النص
+  document.querySelectorAll('.link span').forEach((spanElem, idx) => {
+    spanElem.addEventListener('dblclick', (e) => {
+      e.stopPropagation();
+      const newLabel = prompt("✏️ عدّل النص الظاهر للرابط:", spanElem.innerText);
+      if (newLabel && newLabel.trim() !== "") {
+        spanElem.innerText = newLabel.trim();
+        // حفظ التسميات في localStorage (اختياري)
+        let storedLabels = localStorage.getItem('linkLabels');
+        let labelsObj = storedLabels ? JSON.parse(storedLabels) : {};
+        const linkType = spanElem.closest('.link').getAttribute('data-link');
+        if (linkType) {
+          labelsObj[linkType] = newLabel.trim();
+          localStorage.setItem('linkLabels', JSON.stringify(labelsObj));
+          showToastMessage("✨ تم تحديث النص");
+        }
+      }
+    });
+    // استرجاع التسميات المخزنة
+    let savedLabels = localStorage.getItem('linkLabels');
+    if (savedLabels) {
+      try {
+        const labelsMap = JSON.parse(savedLabels);
+        const parentLink = spanElem.closest('.link');
+        const ltype = parentLink?.getAttribute('data-link');
+        if (ltype && labelsMap[ltype]) {
+          spanElem.innerText = labelsMap[ltype];
+        }
+      } catch(e) {}
+    }
+  });
+  
+  // تأثيرات جمالية إضافية
+  console.log("✨ Pro Links — تم التحميل بنجاح مع إزالة تويتر وجيت هب");
+</script>
+</body>
+</html>
